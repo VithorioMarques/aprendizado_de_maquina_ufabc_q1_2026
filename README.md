@@ -14,7 +14,6 @@ Este projeto utiliza o modelo **YOLOv8** para realizar **detecção e contagem d
 -  Detecção de pessoas usando YOLOv8  
 -  Contagem automática de pessoas por frame  
 -  Desenho de bounding boxes nas detecções  
--  Otimizações para execução em tempo real  
 
 ---
 
